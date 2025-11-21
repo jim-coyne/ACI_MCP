@@ -1,0 +1,32 @@
+{
+  "serverConfig": {
+    "name": "aci",
+    "toolSelectionMode": "whitelist",
+    "enableAllTools": false,
+    "tenantFocus": "production"
+  },
+  "toolConfiguration": {
+    "enabledTools": [
+      "list_tenants",
+      "get_tenant",
+      "create_tenant",
+      "delete_tenant",
+      "list_application_profiles",
+      "create_application_profile",
+      "list_endpoint_groups",
+      "create_endpoint_group",
+      "list_bridge_domains",
+      "create_bridge_domain",
+      "list_vrfs",
+      "create_vrf",
+      "list_contracts",
+      "create_contract",
+      "get_fabric_health",
+      "list_faults",
+      "get_fault_summary",
+      "list_nodes",
+      "get_system_info"
+    ],
+    "disabledTools": []
+  }
+}

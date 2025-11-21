@@ -1,0 +1,9 @@
+{
+  "apicUrl": "https://apic.example.com",
+  "username": "admin",
+  "password": "",
+  "certificateName": "",
+  "privateKey": "",
+  "validateCerts": false,
+  "timeout": 30000
+}
